@@ -1,0 +1,143 @@
+/* ===== Global Reset & Theme ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #7f5af0, #2cb67d);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #16161a;
+}
+
+/* ===== Container ===== */
+.todo-container {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 420px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.todo-container:hover {
+  transform: scale(1.01);
+}
+
+.todo-container h1 {
+  text-align: center;
+  color: #7f5af0;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+}
+
+/* ===== Input & Add Button ===== */
+.todo-input-group {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.2rem;
+}
+
+.todo-input-group input {
+  flex: 1;
+  padding: 0.7rem 1rem;
+  border: 2px solid #d9d9d9;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+.todo-input-group input:focus {
+  border-color: #7f5af0;
+  box-shadow: 0 0 6px rgba(127, 90, 240, 0.5);
+}
+
+.todo-input-group button {
+  padding: 0.7rem 1.2rem;
+  background: #7f5af0;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.todo-input-group button:hover {
+  background: #6c48e0;
+}
+
+/* ===== Todo List ===== */
+.todo-list {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.todo-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f4f4f4;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 0.7rem;
+  transition: 0.2s;
+}
+
+.todo-list li:hover {
+  background: #eaeaea;
+}
+
+/* ===== Buttons inside todos ===== */
+.todo-actions button {
+  margin-left: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: 0.2s;
+}
+
+.todo-actions .uppercase-btn {
+  background: #f4b400;
+  color: white;
+}
+
+.todo-actions .uppercase-btn:hover {
+  background: #e0a200;
+}
+
+.todo-actions .delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.todo-actions .delete-btn:hover {
+  background: #dc2626;
+}
+
+/* ===== Footer Button ===== */
+.uppercase-all-btn {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 1rem;
+  background: #2cb67d;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.uppercase-all-btn:hover {
+  background: #249763;
+}
